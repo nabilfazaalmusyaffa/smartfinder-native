@@ -1,14 +1,18 @@
 /* SmartFinder - skrip halaman google-login */
-func             toggleCustom() {
-            const el = document.            lementById('customForm');
-            el.style.display = el.style.d        isp        lay === 'none' ? 'block' :            ne';
-       }
+function toggleCustom() {
+    const el = document.getElementById('customForm');
+    if (!el) return;
+    el.style.display = el.style.display === 'none' ? 'block' : 'none';
+}
 
-        function submitCustom() {
-            con            ama = document.getElementById('inputNama').value.trim();
-                     onst email = document.getElementById('inputEmail').value.trim();
-                    if (!nama || !email) { alert('Nama dan em l harus             i.'); return; }
-            document.getElementById('c            mNama').value = nama;
-            document.getElementB        yId('mail').value = email;
-            document.getElementById('customGoogleForm').submit();
-        }
+function submitCustom() {
+    const nama = document.getElementById('inputNama').value.trim();
+    const email = document.getElementById('inputEmail').value.trim();
+    if (!nama || !email) {
+        alert('Nama dan email harus diisi.');
+        return;
+    }
+    document.getElementById('customNama').value = nama;
+    document.getElementById('customEmail').value = email;
+    document.getElementById('customGoogleForm').submit();
+}
