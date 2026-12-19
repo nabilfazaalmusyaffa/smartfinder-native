@@ -1,6 +1,7 @@
 # Konfigurasi lokal & data
 database/mysql-data/
 database/mysql.sock
+database/*.sock.lock
 database/mysql.pid
 database/mysql.err
 database/*.sql.gz
