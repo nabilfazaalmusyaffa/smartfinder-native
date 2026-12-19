@@ -14,14 +14,15 @@ Repo: <https://github.com/nabilfazaalmusyaffa/smartfinder-native>
 | --- | --- | --- |
 | HTML | `views/` (30 view) + `public/index.php` | ✅ |
 | CSS | `public/assets/css/smartfinder.css`, `app.css` | ✅ |
-| JavaScript | 13 blok `<script>` inline di `views/` (+ `assets/css` untuk interaksi) | ⚠️ inline, belum ada `*.js` terpisah |
-| PHP | 25 berkas di `app/`, `routes.php`, `public/index.php` | ✅ |
+| JavaScript | 13 blok `<script>` inline di `views/` | ⚠️ inline, belum ada `*.js` terpisah |
+| PHP | 22 berkas: 13 inti `app/*.php` + 8 controller + `routes.php`, `public/index.php` | ✅ |
 | Class PHP memakai **Composer** sebagai package manager | `composer.json` (`autoload.classmap` → `app/`), terbukti: `composer dump-autoload -o` → "Generated optimized autoload files containing 38 classes" | ✅ |
 | **Dilarang memakai framework PHP** | Tidak ada `vendor/autoload` di kode, tidak ada `Illuminate\`, `Symfony\Component`, `CodeIgniter` | ✅ |
 | Export database MySQL (.sql) | `database/smartfinder.sql` (full dump + data) dan `database/schema.sql` (struktur saja) | ✅ |
 | Kode program + dokumen diunggah ke GitHub | Repo ini, branch `main` | ✅ |
 
-Jumlah kode: **13.467 baris** (PHP + CSS), **84 route**, **18 tabel** MySQL.
+Jumlah kode: **13.467 baris** (PHP + CSS), **55 route**, **17 tabel** MySQL,
+**17 kelas model**, **7 controller**.
 
 ---
 
@@ -96,7 +97,7 @@ Halaman admin terpisah **tidak ada** — hanya route yang dijaga guard login (`3
    pengganti Blade tanpa kompilasi template.
 5. **Model** — kelas kecil di `app/models.php` membungkus hasil PDO menjadi objek dengan relasi
    sederhana (`$post->user`, `$post->comments`) dan objek `Tanggal` pengganti Carbon.
-6. **Arsitektur MVC** — `app/controllers/` (7 controller), `app/models.php` (8 model),
+6. **Arsitektur MVC** — `app/controllers/` (7 controller + 1 kelas dasar), `app/models.php` (17 model),
    `views/` (30 template), `public/index.php` sebagai satu-satunya pintu masuk.
 
 ---
@@ -106,8 +107,8 @@ Halaman admin terpisah **tidak ada** — hanya route yang dijaga guard login (`3
 | Syarat soal | Status | Catatan |
 | --- | --- | --- |
 | Video presentasi di YouTube (poin 1) | ❌ belum | Wajib: close-up wajah + sebut nama tiap anggota, jelaskan analisa → desain → kode → demo fitur |
-| Laporan PDF (poin 3) | ❌ belum | Format `PW_B09_Aplikasi-Smart-Finder.pdf`, A4 portrait, spasi 1.5, Times New Roman 12 |
+| Laporan PDF (poin 3) | ✅ sudah | `Downloads/PW_B09_Aplikasi-Smart-Finder.pdf` (26 hlm) | Format `PW_B09_Aplikasi-Smart-Finder.pdf`, A4 portrait, spasi 1.5, Times New Roman 12 |
 | Cover laporan berisi hyperlink YouTube + GitHub | ❌ belum | Butuh link video dulu |
 | Tabel anggota & pembagian tugas (poin 3b) | ❌ belum | Harus ada di laporan |
-| Bagan/grafik analisa (ERD, use case, flowchart) | ⚠️ sebagian | Skema 18 tabel siap jadi dasar ERD |
+| Bagan/grafik analisa (ERD, use case, flowchart) | ⚠️ sebagian | Skema 17 tabel siap jadi dasar ERD |
 | Kirim email ke arikurniawan@unesa.ac.id | ❌ belum | Subject: `PW_B09_Aplikasi-Smart-Finder` |
