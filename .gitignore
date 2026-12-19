@@ -1,0 +1,19 @@
+# Konfigurasi lokal & data
+database/mysql-data/
+database/mysql.sock
+database/mysql.pid
+database/mysql.err
+database/*.sql.gz
+.env
+.env.local
+
+# Dependensi Composer (dipasang lewat `composer install`)
+/vendor/
+
+# Unggahan pengguna
+public/assets/uploads/*/*
+!public/assets/uploads/*/.gitkeep
+
+# Berkas sistem
+.DS_Store
+*.log

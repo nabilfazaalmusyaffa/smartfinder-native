@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Jangan tulis ulang berkas/folder yang benar-benar ada (CSS, gambar, unggahan).
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Semua request lain diarahkan ke front controller.
+RewriteRule ^ index.php [L]
