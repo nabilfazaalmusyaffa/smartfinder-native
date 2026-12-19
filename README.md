@@ -74,6 +74,7 @@ SmartFinder-Native/
 │   ├── .htaccess           rewrite untuk Apache
 │   └── assets/
 │       ├── css/            smartfinder.css (desain asli) + app.css (utility)
+│       ├── js/             9 berkas skrip halaman (daftar, login, komunitas, dll.)
 │       ├── images/         logo, avatar default
 │       └── uploads/        lampiran unggahan (postingan, materi, obrolan)
 ├── app/                    inti aplikasi (tidak boleh diakses browser)
