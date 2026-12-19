@@ -325,7 +325,7 @@
     transform: rotate(180deg);
 }
 </style>
-<?php $__sections['scripts'] = ob_get_clean(); ?>
+<?php $__sections['styles'] = ob_get_clean(); ?>
 
 <?php ob_start(); ?>
 <div style="max-width: 1100px; margin: 0 auto;">
@@ -1062,6 +1062,6 @@
     }
 
 </script>
-<?php $__sections['styles'] = $__sections['scripts'] = ob_get_clean(); ?>
+<?php $__sections['scripts'] = ob_get_clean(); ?>
 
 <?php ob_end_clean(); $__sections = $__sections ?? []; require __DIR__ . '/layouts/dashboard.php'; ?>
