@@ -5,18 +5,8 @@ Hanya HTML, CSS, JavaScript, dan PHP murni + MySQL (PDO). Tidak ada framework, t
 tidak ada ORM. Composer dipakai hanya sebagai *package manager* (autoload + metadata proyek),
 bukan untuk menarik framework.
 
-Proyek lama (`~/smart-finder-mahasiswa`, Laravel) **tidak diubah sama sekali** — tidak ada satu berkas pun
-yang diedit, dan status git-nya tetap bersih seperti commit terakhir. Folder ini adalah proyek terpisah
-yang berdiri sendiri dan bisa dikumpulkan untuk UAS Pemrograman Web.
-
-| Folder | Isi | Dipakai untuk UAS? |
-| --- | --- | --- |
-| `~/smart-finder-mahasiswa` | SmartFinder asli (Laravel) | Tidak — hanya rujukan tampilan, tidak diubah |
-| `~/SmartFinder-Original-Copy` | Salinan cadangan utuh versi Laravel | Tidak — cadangan saja |
-| `~/SmartFinder-Native` | Proyek ini: PHP native tanpa framework | Ya |
-
-Tidak ada saling ketergantungan: aplikasi ini tidak membaca berkas dari dua folder di atas,
-sehingga bisa di-zip dan dijalankan sendiri di komputer lain.
+Proyek ini berdiri sendiri dan tidak bergantung pada folder atau proyek lain, sehingga dapat
+di-<i>clone</i> dan dijalankan langsung di komputer mana pun.
 
 ---
 
@@ -109,7 +99,6 @@ SmartFinder-Native/
 ├── database/
 │   ├── schema.sql          struktur tabel (MySQL 8 / MariaDB)
 │   └── migrate.php         buat database + seed data contoh
-├── tools/                  skrip konversi view dari proyek Laravel (sekali pakai)
 └── serve.sh                jalankan server pengembangan
 ```
 
