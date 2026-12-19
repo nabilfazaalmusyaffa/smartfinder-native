@@ -67,7 +67,7 @@ class MahasiswaController extends Controller
             'nama'     => 'required|max:255',
             'username' => 'required|max:100|unique:mahasiswa,username',
             'email'    => 'required|email|unique:mahasiswa,email',
-            'password' => 'required|min:6',
+            'password' => 'required|min:6|confirmed',
             'phone'    => 'max:20',
         ]);
 

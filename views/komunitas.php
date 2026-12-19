@@ -558,12 +558,6 @@
 <?php $__sections['content'] = ob_get_clean(); ?>
 
 <?php ob_start(); ?>
-    <script>
-        function toggleFields(cat) {
-            document.getElementById('fieldAttachment').style.display = (cat === 'materi') ? 'block' : 'none';
-            document.getElementById('fieldSchedule').style.display = (cat === 'study_group') ? 'block' : 'none';
-            document.getElementById('fieldEventDate').style.display = (cat === 'event') ? 'block' : 'none';
-        }
-    </script>
+    <script src="<?= e(asset('js/komunitas.js')) ?>"></script>
 <?php $__sections['styles'] = ob_get_clean(); ?>
 <?php ob_end_clean(); $__sections = $__sections ?? []; require __DIR__ . '/layouts/dashboard.php'; ?>
